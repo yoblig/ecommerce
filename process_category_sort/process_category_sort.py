@@ -83,6 +83,7 @@ brands = {
     "NIKE":             {"name": "NIKE",              "id": 298, "men": 46,  "women": 79},
     "OURAY":            {"name": "OURAY",             "id": 299, "men": 48,  "women": 82},
     "REYN SPOONER":     {"name": "REYN SPOONER",      "id": 286, "men": 0,   "women": 0},
+    "SLAM":             {"name": "SLAM",              "id": 360, "men": 0,   "women": 0},
     "USCAPE":           {"name": "USCAPE",            "id": 292, "men": 0,   "women": 0},
     "VANTAGE":          {"name": "VANTAGE",           "id": 0,   "men": 0,   "women": 0},
     "WRANGLER":         {"name": "WRANGLER",          "id": 294, "men": 0,   "women": 0},
